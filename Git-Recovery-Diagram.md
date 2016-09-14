@@ -1,0 +1,1 @@
+![git diagram to deal with mess ups](http://justinhileman.info/article/git-pretty/git-pretty.png)
